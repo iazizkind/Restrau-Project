@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+}
+.box{
+    display: inline-block;
+}
+body{
+    background-color: rgb(240, 229, 229);
+}
+.image{
+    position: relative;
+}
+.image img{
+    height: 350px;
+    width: auto;
+    margin: 5px;
+    border-radius: 20px;
+}
+.container{
+    display: inline-block;
+    border-radius: 10px;
+    margin: 10px;
+    border: 10px;
+}
+.container:hover{
+    background-color: white;
+    cursor: pointer;
+    border-color: white;
+}
+.Restaurant{
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.Rest_type{
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.price{
+    position:absolute;
+    right: 0px;
+}
+.rating{
+    background-color: green;
+    padding: 5px;
+    border-radius: 10px;
+    position: absolute;
+    right: 0px;
+}
+.location{
+    margin-bottom: 10px;
+    position:relative;
+}
+.distance{
+    position:absolute;
+    right:0px;
+}
+.Off{
+    position: absolute;
+    background-color: rgba(0, 128, 0, 0.5);
+    left: 10px;
+    bottom: 20px;
+    height: 30px;
+    width: 100px;
+}
+.head{
+    height: 200px;
+}
+.first{
+    height: 40px;
+    width: 100%;
+    margin-left: 100px;
+}
+.zomato{
+    font-weight: bold;
+    font-size: 40px;
+    color: red;
+    margin-right: 40px;
+    margin-top: 20px;
+}
+.head{
+    background-color: white;
+}
+.log {
+    margin-left: 100px;
+    background-color: white;
+}
+button{
+    background-color: white;
+    border: none;
+}
+.Search input{
+    height: 30px;
+    width: 150px;
+}
+.dining img{
+    height: 40px;
+    width: 40px;
+    
+}
+.second{
+    margin-top: 70px;
+    margin-left: 100px;
+}
+.dining p{
+    margin-left: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.delivery img{
+    height: 40px;
+    width: 40px;
+    
+}
